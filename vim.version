@@ -1,0 +1,151 @@
+VIM - Vi IMproved 9.1 (2024 Jan 02, compiled Jan 23 2026 17:45:42)
+macOS version - arm64
+Included patches: 1-2103
+Compiled by ujtja16@CDDEBERMC003688
+Huge version without GUI.  Features included (+) or not (-):
++acl
++arabic
++autocmd
++autochdir
+-autoservername
+-balloon_eval
++balloon_eval_term
+-browse
+++builtin_terms
++byte_offset
++channel
++cindent
++clientserver
++clipboard
++clipboard_provider
++cmdline_compl
++cmdline_hist
++cmdline_info
++comments
++conceal
++cryptv
++cscope
++cursorbind
++cursorshape
++dialog_con
++diff
++digraphs
+-dnd
+-ebcdic
++emacs_tags
++eval
++ex_extra
++extra_search
+-farsi
++file_in_path
++find_in_path
++float
++folding
+-footer
++fork()
+-gettext
+-hangul_input
++iconv
++insert_expand
++ipv6
++job
++jumplist
++keymap
++lambda
++langmap
++libcall
++linebreak
++lispindent
++listcmds
++localmap
+-lua
++menu
++mksession
++modify_fname
++mouse
+-mouseshape
++mouse_dec
+-mouse_gpm
+-mouse_jsbterm
++mouse_netterm
++mouse_sgr
+-mouse_sysmouse
++mouse_urxvt
++mouse_xterm
++multi_byte
++multi_lang
+-mzscheme
++netbeans_intg
++num64
++packages
++path_extra
+-perl
++persistent_undo
++popupwin
++postscript
++printer
++profile
+-python
++python3
++quickfix
++reltime
++rightleft
+-ruby
++scrollbind
++signs
++smartindent
++socketserver
+-sodium
++sound
++spell
++startuptime
++statusline
+-sun_workshop
++syntax
++tabpanel
++tag_binary
+-tag_old_static
+-tag_any_white
+-tcl
++termguicolors
++terminal
++terminfo
++termresponse
++textobjects
++textprop
++timers
++title
+-toolbar
++user_commands
++vartabs
++vertsplit
++vim9script
++viminfo
++virtualedit
++visual
++visualextra
++vreplace
+-wayland
+-wayland_clipboard
+-wayland_focus_steal
++wildignore
++wildmenu
++windows
++writebackup
+-X11
+-xattr
+-xfontset
+-xim
+-xpm
+-xsmp
+-xterm_clipboard
+-xterm_save
+   system vimrc file: "$VIM/vimrc"
+     user vimrc file: "$HOME/.vimrc"
+ 2nd user vimrc file: "~/.vim/vimrc"
+ 3rd user vimrc file: "~/.config/vim/vimrc"
+      user exrc file: "$HOME/.exrc"
+       defaults file: "$VIMRUNTIME/defaults.vim"
+  fall-back for $VIM: "/usr/local/share/vim"
+Compilation: gcc -c -I. -Iproto -DHAVE_CONFIG_H -DMACOS_X -DMACOS_X_DARWIN -g -O2 -D_REENTRANT -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=1 
+Linking: gcc -L/usr/local/lib -o vim -lm -lncurses -liconv -framework AppKit -L/opt/homebrew/opt/python@3.13/Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin -lpython3.13 -framework CoreFoundation 
